@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="12dp"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/cartName"
+            android:text="Burger"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/cartPrice"
+            android:text="₹120"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/removeBtn"
+        android:text="-"
+        android:layout_width="40dp"
+        android:layout_height="40dp"/>
+
+    <TextView
+        android:id="@+id/qty"
+        android:text="1"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:layout_width="40dp"
+        android:layout_height="40dp"/>
+
+    <Button
+        android:id="@+id/addBtn"
+        android:text="+"
+        android:layout_width="40dp"
+        android:layout_height="40dp"/>
+
+</LinearLayout>
